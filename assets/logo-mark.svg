@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Second Brain OS: 4 ช่อง = P.A.R.A. ช่องขวาบนโปร่ง = สมองที่ไม่ต้องแบกทุกอย่าง -->
+  <rect x="4" y="4" width="18" height="18" rx="6" fill="#D7262E"/>
+  <rect x="27" y="5" width="16" height="16" rx="5.5" stroke="#D7262E" stroke-width="2.5"/>
+  <rect x="4" y="26" width="18" height="18" rx="6" fill="#D7262E"/>
+  <rect x="26" y="26" width="18" height="18" rx="6" fill="#D7262E"/>
+</svg>

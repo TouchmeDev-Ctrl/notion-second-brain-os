@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Second Brain OS · เทมเพลต Notion จัดการชีวิตด้วยหลัก PARA</title>
+  <meta name="description" content="Second Brain OS เทมเพลต Notion ที่ช่วยให้สมองไม่ต้องแบกทุกอย่าง จัดงาน โปรเจกต์ โน้ต และเป้าหมายไว้ในที่เดียวด้วยหลัก PARA">
+  <link rel="icon" type="image/png" href="assets/logo-avatar.png">
+  <link rel="apple-touch-icon" href="assets/logo-avatar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Kanit:wght@300;400;500;600;700&family=Mali:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- แถบโปรโมชันบนสุด -->
+  <a class="promo-bar" href="#buy">
+    <span class="promo-bar__tag">โปรปีใหม่</span>
+    <span class="promo-bar__text">ราคาเปิดตัว <span data-p="price">790</span>.- ใช้โค้ด <b><span data-p="code">NEWYEAR27</span></b><span class="promo-bar__sub"><span class="promo-bar__dot"> · </span>ราคาปกติ 1,590.-</span></span>
+    <svg class="promo-bar__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#top" class="brand" aria-label="Second Brain OS หน้าแรก">
+        <img class="brand__logo" src="assets/logo-avatar.png" alt="" width="36" height="36">
+        <span>Second Brain <span class="red">OS</span></span>
+      </a>
+      <nav class="nav__links" id="nav-menu" aria-label="เมนูหลัก">
+        <a href="#video">วิดีโอแนะนำ</a>
+        <a href="#para">จุดเด่น</a>
+        <a href="#features">ฟีเจอร์</a>
+        <a href="#buy">ราคา</a>
+        <a href="#faq">คำถาม</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="btn btn--sm" data-buy href="https://buy.stripe.com/dRm8wRctxd4Q1PR1mFbEA07?prefilled_promo_code=NEWYEAR27">ซื้อเทมเพลต</a>
+        <button class="nav__toggle" type="button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO + DASHBOARD -->
+    <section class="hero">
+      <div class="wrap wrap--wide hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow"><img class="eyebrow__logo" src="assets/notion-logo.png" width="18" height="18" alt="">Notion Template · จัดการชีวิตด้วย PARA</p>
+        <h1>เลิกจำทุกอย่าง<br><span class="red"><span class="nowrap">แล้วให้ Notion</span> <span class="nowrap">จำแทนคุณ</span></span></h1>
+        <p class="lead lead--stack"><span class="lead__1"><span class="nowrap">รู้ว่าวันนี้ต้องทำอะไร</span> <span class="nowrap">งานไหนต้องจัดการ</span> <span class="nowrap">และเป้าหมายอยู่ตรงไหน</span></span><span class="lead__2"><span class="lead__pain"><span class="nowrap">ไม่ต้องสลับหลายแอปเพื่อหางาน</span> <span class="nowrap">ไม่ต้องคอยจำทุกอย่างไว้ในหัว</span></span> <span class="nowrap">รวมงาน ไอเดีย โปรเจกต์</span> <span class="nowrap">และเป้าหมายไว้ใน</span> <strong class="red nowrap">Notion Second Brain OS</strong> <span class="nowrap">ที่พร้อมใช้งานทันที</span></span></p>
+        <div class="hero__cta">
+          <a class="btn" data-buy href="https://buy.stripe.com/dRm8wRctxd4Q1PR1mFbEA07?prefilled_promo_code=NEWYEAR27"><span>ซื้อเลย <span data-p="price">790</span> บาท</span></a>
+          <a class="btn btn--ghost" href="https://second-brain-1.notion.site/Second-Brain-OS-3980be75716680e49b4bc25b53deacad" target="_blank" rel="noopener">
+            ดูระบบจริง
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <span class="hand-note hand-note--cta" data-draw aria-hidden="true">
+            <svg class="hand-note__arrow" viewBox="0 0 90 50"><path class="hn-line" d="M84 44 C 80 18, 52 8, 10 16"/><path class="hn-head" d="M23 6 L9 16 L22 27"/></svg>
+            <span class="hand-note__text">เปิดดูของจริงก่อนซื้อได้</span>
+          </span>
+        </div>
+        <p class="hero__deal">ราคาเปิดตัว <span data-p="price">790</span> บาท ด้วยโค้ด <b><span data-p="code">NEWYEAR27</span></b> · <span class="nowrap">ราคาปกติ 1,590 บาท</span></p>
+        <p class="note">จ่ายครั้งเดียว ใช้ได้ตลอด · <span class="nowrap">ชำระผ่าน Stripe รองรับบัตรและ PromptPay</span></p>
+      </div>
+
+      <div class="hero__showcase">
+        <div class="showcase">
+          <div class="apps" aria-hidden="true">
+            <img class="app app--line" src="assets/apps/line.webp" width="192" height="192" alt="">
+            <img class="app app--gmail" src="assets/apps/gmail.webp" width="192" height="192" alt="">
+            <img class="app app--calendar" src="assets/apps/calendar.webp" width="192" height="192" alt="">
+            <img class="app app--drive" src="assets/apps/drive.webp" width="192" height="192" alt="">
+            <img class="app app--notes" src="assets/apps/notes.webp" width="192" height="192" alt="">
+            <img class="app app--notion" src="assets/apps/notion.webp" width="192" height="192" alt="">
+          </div>
+          <figure class="showcase__window">
+            <div class="window__bar"><span></span><span></span><span></span><p>Second Brain OS · หน้าหลัก</p></div>
+            <div class="showcase__screen"><img src="assets/pages/dashboard-full.webp" width="1601" height="1525" alt="หน้าหลักของ Second Brain OS แสดง Quick Capture และหมวดหมู่ชีวิต"></div>
+          </figure>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- VIDEO TOUR -->
+    <section class="section tour" id="video">
+      <div class="wrap wrap--wide">
+        <div class="rule-title">
+          <span class="rule-title__label">VIDEO · 36 วิ</span>
+          <span class="rule-title__line" aria-hidden="true"></span>
+          <h2>SECOND BRAIN <span class="red">OS</span></h2>
+          <span class="rule-title__line rule-title__line--end" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="wrap wrap--wide tour__stage">
+        <p class="tour__note" data-draw aria-hidden="true">
+          <span class="tour__note-text">วิดีโอแนะนำ</span>
+          <svg class="tour__arrow" viewBox="0 0 130 80" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path class="tour__arrow-line" d="M118 76 C 126 40, 88 16, 14 22"/>
+            <path class="tour__arrow-head" d="M27 11 L13 22 L28 32"/>
+          </svg>
+        </p>
+        <div class="video">
+          <video id="intro" src="assets/intro.mp4" poster="assets/poster.jpg" preload="metadata" playsinline controls></video>
+          <button class="video__play" type="button" aria-label="เล่นวิดีโอแนะนำ">
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMPLATE PREVIEW -->
+    <section class="section preview" id="preview">
+      <div class="wrap preview__grid">
+        <div class="preview__text">
+          <p class="eyebrow">ปัญหาที่หลายคนเจอ</p>
+          <h2>ทุกอย่างกระจัดกระจาย<br>จนคุณไม่รู้ว่า<span class="red">ต้องเริ่มตรงไหน</span></h2>
+          <p class="section__lead">งานอยู่ในที่หนึ่ง ไอเดียอยู่อีกที่ และสิ่งที่ต้องทำก็เต็มไปหมด</p>
+          <p class="section__lead">Notion Second Brain OS ช่วยรวบรวมทุกอย่างไว้ในที่เดียว เพื่อให้คุณรู้ว่าต้องทำอะไรต่อ โดยไม่ต้องคอยจำทุกอย่างเอง</p>
+        </div>
+
+        <figure class="window">
+          <div class="window__bar" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <p>Second Brain OS · Dashboard</p>
+            <button class="window__zoom" type="button" data-lightbox-open>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              ขยายดู
+            </button>
+          </div>
+          <div class="window__scroll" tabindex="0" aria-label="ภาพหน้าหลักของเทมเพลต เลื่อนลงเพื่อดูทั้งหน้า">
+            <img src="assets/template-preview.webp?v=2" width="675" height="2000" loading="lazy" data-lightbox-open
+                 alt="หน้าหลักของเทมเพลต Second Brain OS มีส่วนหมวดหมู่ชีวิต, Inbox, งานของฉัน, โปรเจกต์, โน้ต, แหล่งข้อมูล, เป้าหมาย และผู้ติดต่อ">
+          </div>
+          <figcaption class="window__hint">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            เลื่อนเพื่อดูทั้งหน้า · กดที่รูปเพื่อขยาย
+          </figcaption>
+        </figure>
+
+        <dialog class="lightbox" id="lightbox" aria-label="ภาพหน้าหลักของเทมเพลตแบบขยาย">
+          <button class="lightbox__close" type="button" aria-label="ปิด">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+          <div class="lightbox__scroll">
+            <img src="assets/template-preview.webp?v=2" width="675" height="2000" alt="หน้าหลักของเทมเพลต Second Brain OS แบบเต็มหน้า">
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- PITCH -->
+    <section class="pitch">
+      <div class="wrap pitch__inner">
+        <h2>ถ้าคุณอยากใช้ Notion ให้เป็น Second Brain<br>นี่คือ Notion Template ที่ช่วยให้คุณ<span class="red">เริ่มต้นได้ทันที</span></h2>      </div>
+    </section>
+
+    <!-- WHO IT'S FOR -->
+    <section class="section" id="for-who">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Second Brain นี้<span class="red nowrap">เหมาะกับใคร</span></h2>
+        </div>
+
+        <div class="audience">
+          <article class="who">
+            <div class="who__icon"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></div>
+            <h3>เจ้าของธุรกิจ / ฟรีแลนซ์</h3>
+            <p>อยากจัดการงานและโปรเจกต์ทั้งหมดให้อยู่ในระบบเดียว ไม่ต้องสลับหลายแอป และไม่ต้องคอยจำทุกอย่างเอง</p>
+          </article>
+          <article class="who">
+            <div class="who__icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9.2v5.6l4.6-2.8z"/></svg></div>
+            <h3>ครีเอเตอร์ / นักทำคอนเทนต์</h3>
+            <p>เก็บรายชื่อคนสำคัญพร้อมประวัติการติดต่อ ไม่ต้องขุดแชทหาเบอร์ทีหลัง</p>
+          </article>
+          <article class="who">
+            <div class="who__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+            <h3>คนที่อยากพัฒนาตัวเอง</h3>
+            <p>มีเป้าหมายหลายอย่าง แต่ทำไม่ต่อเนื่อง อยากวางแผน ติดตาม และลงมือทำได้อย่างเป็นระบบ</p>
+          </article>
+          <article class="who">
+            <div class="who__icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+            <h3>พนักงานออฟฟิศ / หัวหน้าทีม</h3>
+            <p>มีงานและโปรเจกต์หลายอย่างที่ต้องดูแล อยากจัดลำดับความสำคัญและเห็นภาพรวมของงานทั้งหมด</p>
+          </article>
+          <article class="who">
+            <div class="who__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></div>
+            <h3>นักเรียน / นักศึกษา</h3>
+            <p>มีทั้งงานเรียน โน้ต โปรเจกต์ และสิ่งที่ต้องทำ อยากเก็บทุกอย่างไว้เป็นระบบและค้นหาได้ง่าย</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARA -->
+    <section class="section" id="para">
+      <div class="wrap">
+        <h2>ไม่ใช่แค่ Template ที่ดูดี<br>สร้างมาเพื่อให้คุณ <span class="red nowrap">"ใช้งานจริง"</span></h2>
+        <p class="section__lead">ทุกฟีเจอร์ออกแบบมาแก้ปัญหาจริง ไม่ใช่แค่สวยแต่ใช้ไม่ได้</p>
+
+        <div class="bento">
+          <article class="bento__card bento__card--lg">
+            <div class="bento__media"><img src="assets/features/tasks.png" width="268" height="220" loading="lazy" alt="ตารางงานทั้งหมดพร้อมสถานะ วางแผนอยู่ กำลังดำเนินอยู่ และเสร็จสมบูรณ์"></div>
+            <h3>จัดการงานได้ ไม่มีตกหล่น</h3>
+            <p>จัดการงานแบบไม่ต้องคิดเยอะ เห็นสถานะทุกงานในหน้าเดียว</p>
+          </article>
+          <article class="bento__card bento__card--lg">
+            <div class="bento__media"><img src="assets/features/progress.png" width="270" height="220" loading="lazy" alt="การ์ดโปรเจกต์แสดงสถานะปัจจุบัน ความคืบหน้าของงาน และจำนวนวันเกินกำหนด"></div>
+            <h3>เห็นความคืบหน้าแบบเรียลไทม์</h3>
+            <p>มองเห็นภาพรวมชัดเจน โปรเจกต์ไหนใกล้เสร็จ ไหนช้ากว่ากำหนด</p>
+          </article>
+          <article class="bento__card">
+            <div class="bento__media"><img src="assets/features/capture.png" width="266" height="186" loading="lazy" alt="หน้า Quick Capture สำหรับจดไอเดียและสร้างงานอย่างรวดเร็ว"></div>
+            <h3>Quick Capture</h3>
+            <p>จดไอเดียได้ในไม่กี่วินาที ก่อนที่จะลืม แล้วค่อยจัดหมวดทีหลัง โดยไม่ต้องคิดตอนนั้นว่าควรเก็บไว้ตรงไหน</p>
+          </article>
+          <article class="bento__card">
+            <div class="bento__media"><img src="assets/features/timeline.png" width="266" height="186" loading="lazy" alt="รายการงานที่จัดกลุ่มตามวันที่"></div>
+            <h3>จัดกลุ่มตามวันที่<br>เห็นชัดทุกเดดไลน์</h3>
+            <p>เห็นงานเรียงตามวันที่ ไม่พลาดเดดไลน์ไหนแน่นอน</p>
+          </article>
+          <article class="bento__card">
+            <div class="bento__media"><img src="assets/features/areas.png" width="266" height="186" loading="lazy" alt="เมนูหมวดหมู่ชีวิต โปรเจกต์ งาน แหล่งข้อมูล โน้ต หัวข้อ เป้าหมาย และ Reading Tracker"></div>
+            <h3>ทุกหมวดหมู่ชีวิต<br>อยู่ในเมนูเดียว</h3>
+            <p>สลับดูแต่ละด้านของชีวิตได้จากเมนูเดียว ไม่ต้องหาไปมา</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES: หน้าต่างๆ ในเทมเพลต -->
+    <section class="section section--tint" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>ทุกอย่างที่คุณต้องการ<br>เพื่อสร้าง<span class="red nowrap">ระบบของคุณเอง</span></h2>
+          <p class="section__lead">ไม่ต้องเริ่มจากหน้าว่าง และไม่ต้องเสียเวลาสร้างระบบเองทีละส่วน</p>
+        </div>
+
+        <div class="pages">
+          <article class="page-card page-card--wide">
+            <div class="tablet"><div class="tablet__screen"><img src="assets/pages/dashboard.png" data-full="assets/pages/dashboard-full.webp" width="1149" height="756" loading="lazy" alt="หน้าหลักของเทมเพลต แสดง Quick Capture และหมวดหมู่ชีวิต"></div></div>
+            <div class="page-card__text">
+              <h3>Main Dashboard <small>หน้าหลัก</small></h3>
+              <p>เห็นภาพรวมงาน โปรเจกต์ และเป้าหมายทั้งหมดในหน้าเดียว ไม่ต้องเปิดหลายหน้าเพื่อตามงาน</p>
+            </div>
+          </article>
+          <article class="page-card">
+            <div class="tablet"><div class="tablet__screen"><img src="assets/pages/areas.png" width="692" height="430" loading="lazy" alt="หน้า My Life แสดงหมวดหมู่ชีวิตต่าง ๆ"></div></div>
+            <h3>Areas <small>หมวดหมู่ชีวิต</small></h3>
+            <p>กำหนดด้านต่าง ๆ ของชีวิต เช่น งาน การเงิน สุขภาพ เพื่อจัดทุกอย่างให้เป็นระเบียบ</p>
+          </article>
+          <article class="page-card">
+            <div class="tablet"><div class="tablet__screen"><img src="assets/pages/projects.png" data-full="assets/pages/projects-full.png" width="1149" height="756" loading="lazy" alt="หน้า My Projects แสดงการ์ดโปรเจกต์และความคืบหน้า"></div></div>
+            <h3>Projects <small>โปรเจกต์</small></h3>
+            <p>จัดการทุกโปรเจกต์ของคุณ และมองเห็นภาพรวมความคืบหน้าได้ในที่เดียว</p>
+          </article>
+          <article class="page-card">
+            <div class="tablet"><div class="tablet__screen"><img src="assets/pages/tasks.png" data-full="assets/pages/tasks-full.png" width="1149" height="756" loading="lazy" alt="หน้างาน แสดงตารางงาน สถานะ ความเร่งด่วน และวันครบกำหนด"></div></div>
+            <h3>Tasks <small>งาน</small></h3>
+            <p>จัดการทุกงานได้ง่าย ๆ ทั้งจากหน้าหลักเดียว หรือแยกดูตามแต่ละด้านของชีวิตและโปรเจกต์</p>
+          </article>
+          <article class="page-card">
+            <div class="tablet"><div class="tablet__screen"><img src="assets/pages/notes.png" data-full="assets/pages/notes-full.png" width="1149" height="756" loading="lazy" alt="หน้าโน้ต แสดงโน้ตที่ปักหมุดและหัวข้อโน้ตต่าง ๆ"></div></div>
+            <h3>Notes <small>โน้ต</small></h3>
+            <p>จดและเก็บโน้ตส่วนตัวไว้ในที่เดียว ไม่ต้องกลัวลืมอะไรอีก</p>
+          </article>
+          <article class="page-card">
+            <div class="tablet"><div class="tablet__screen"><img src="assets/pages/resources.png" data-full="assets/pages/resources-full.png" width="1149" height="756" loading="lazy" alt="หน้าแหล่งข้อมูล แสดงหัวข้อและแหล่งข้อมูลที่บันทึกไว้"></div></div>
+            <h3>Resources <small>แหล่งข้อมูล</small></h3>
+            <p>เก็บลิงก์ บทความ วิดีโอ และเอกสารที่มีประโยชน์ไว้ใช้ภายหลัง</p>
+          </article>
+          <article class="page-card">
+            <div class="tablet"><div class="tablet__screen"><img src="assets/pages/goals.png" data-full="assets/pages/goals-full.png" width="1149" height="756" loading="lazy" alt="หน้าเป้าหมาย แสดงเป้าหมาย ความคืบหน้า และไทม์ไลน์วันครบกำหนด"></div></div>
+            <h3>Goals <small>เป้าหมาย</small></h3>
+            <p>กำหนดเป้าหมาย ติดตามความคืบหน้า และเชื่อมโยงกับโปรเจกต์ที่ช่วยให้คุณไปถึงเป้าหมาย</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EASY START -->
+    <section class="easy">
+      <div class="wrap easy__inner">
+        <h2>ไม่ต้องเก่ง Notion <span class="red nowrap">ก็ใช้ได้</span></h2>
+        <p class="section__lead">ทุกอย่างถูกออกแบบมาให้เริ่มใช้งานได้ง่าย พร้อม Video Tutorial + คู่มือแบบละเอียด เพื่อช่วยให้คุณเริ่มต้นได้ทันที</p>
+        <ul class="easy__chips">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/></svg>
+            Video Tutorial
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v13.5"/></svg>
+            คู่มือแบบละเอียด
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 STEPS -->
+    <section class="section" id="steps">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Second Brain ของคุณ<br>พร้อมใช้งานใน <span class="red nowrap">3 ขั้นตอนง่าย ๆ</span></h2>
+          <p class="section__lead">ไม่ต้องตั้งค่าอะไรซับซ้อน ทำตาม 3 ขั้นตอนนี้ แล้วเริ่มจัดการชีวิตได้เลย</p>
+        </div>
+
+        <div class="steps">
+          <!-- 1 รับ Template -->
+          <article class="step">
+            <div class="step__art" aria-hidden="true">
+              <div class="mock-mail">
+                <div class="mock-mail__head">
+                  <span class="mock-mail__avatar"><img src="assets/logo-avatar.png" alt=""></span>
+                  <div><b>Second Brain OS</b><small>ลิงก์ Template ของคุณพร้อมแล้ว</small></div>
+                </div>
+                <div class="mock-lines"><i></i><i></i><i class="short"></i></div>
+                <span class="mock-mail__btn">เปิด Template</span>
+              </div>
+              <div class="mock-receipt">
+                <small>ชำระเงินสำเร็จ</small>
+                <b><span data-p="price">790</span> บาท</b>
+                <span class="mock-check">
+                  <svg viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></svg>
+                </span>
+              </div>
+            </div>
+            <span class="step__num">1</span>
+            <h3>รับ Template</h3>
+            <p>ชำระเงินแล้วรับลิงก์ Template ทางอีเมลทันที</p>
+          </article>
+
+          <!-- 2 Duplicate -->
+          <article class="step">
+            <div class="step__art" aria-hidden="true">
+              <div class="mock-page">
+                <div class="mock-page__bar">
+                  <span></span><span></span><span></span>
+                  <em class="mock-dup">Duplicate</em>
+                </div>
+                <img src="assets/pages/dashboard-top.png" alt="" loading="lazy">
+              </div>
+              <svg class="mock-cursor" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z"/></svg>
+            </div>
+            <span class="step__num">2</span>
+            <h3>Duplicate</h3>
+            <p>กด Duplicate เพียงครั้งเดียว เพื่อคัดลอกระบบเข้า Notion ของคุณ</p>
+          </article>
+
+          <!-- 3 เริ่มใช้งาน -->
+          <article class="step">
+            <div class="step__art" aria-hidden="true">
+              <div class="mock-guide">
+                <b>คู่มือเริ่มต้นใช้งาน</b>
+                <ul>
+                  <li class="done">ตั้งค่าหมวดหมู่ชีวิต</li>
+                  <li class="done">เพิ่มโปรเจกต์แรก</li>
+                  <li>จดงานลง Inbox</li>
+                  <li>ตั้งเป้าหมายของปีนี้</li>
+                </ul>
+              </div>
+              <div class="mock-tablet">
+                <div class="mock-tablet__screen"><img src="assets/pages/dashboard-top.png" alt="" loading="lazy"></div>
+              </div>
+            </div>
+            <span class="step__num">3</span>
+            <h3>เริ่มใช้งาน</h3>
+            <p>ทำตามคู่มือ ตั้งค่าระบบ และเริ่มจัดการชีวิตของคุณได้ทันที</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER STORY -->
+    <section class="section" id="story">
+      <div class="wrap">
+        <div class="story">
+          <aside class="story__side">
+            <img class="story__avatar" src="assets/logo-avatar.png" width="120" height="120" alt="ผู้สร้าง Second Brain OS">
+            <p class="story__who">ผู้สร้าง Second Brain OS</p>
+            <a class="story__ig" href="https://www.instagram.com/_ccrimsonn/" target="_blank" rel="noopener">IG @_ccrimsonn</a>
+            <ol class="story__path">
+              <li>งานกระจัดกระจาย</li>
+              <li>เจอ Notion แต่ใช้ยาก</li>
+              <li>เจอแนวคิด Second Brain</li>
+              <li class="is-now">สร้าง Second Brain OS</li>
+            </ol>
+          </aside>
+
+          <div class="story__body">
+            <p class="eyebrow">ทำไมผมถึงสร้าง Second Brain OS</p>
+            <h2>ผมเองก็เคยเป็นคน<br>ที่งาน<span class="red">ไม่เสร็จสักอย่าง</span></h2>
+            <p>เมื่อก่อนงานของผมกระจัดกระจายไปหมด จนไม่รู้ว่างานไหนอยู่ตรงไหน เริ่มไว้หลายอย่าง แต่สุดท้ายก็ไม่มีอะไรเสร็จสักอย่าง</p>
+            <p>จนได้รู้จัก Notion แต่ตอนแรกมันใช้ยากมาก แถมมี Template ให้เลือกเยอะจนไม่รู้จะเริ่มตรงไหน</p>
+            <p>แล้วผมก็ไปเจอ Template ของต่างชาติที่ชื่อว่า Second Brain แนวคิดเรื่อง "สมองที่สอง" ที่คอยจำและจัดระเบียบงานแทนเรา ทำให้ผมอยากรู้ว่ามันจะช่วยแก้ปัญหาของผมได้จริงไหม</p>
+            <p>ผมเลยเริ่มศึกษา Notion อย่างจริงจัง ลองสร้าง ลองปรับ ลองใหม่อยู่หลายรอบ จนสร้าง Template เองได้</p>
+            <p class="story__end"><b>Second Brain OS</b> คือระบบที่ผมสร้างขึ้นเพื่อแก้ปัญหาของตัวเองก่อน ให้ทุกงานมีที่อยู่ เปิดมาแล้วรู้ว่าต้องทำอะไรต่อ วันนี้ผมเลยอยากส่งต่อให้คนที่เจอปัญหาแบบเดียวกัน จะได้ไม่ต้องเริ่มจากศูนย์เหมือนผม</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER -->
+    <section class="section" id="compare">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>ชีวิตคุณจะเปลี่ยนไป<br>แค่มี<span class="red">ระบบ</span></h2>
+        </div>
+
+        <div class="compare">
+          <div class="compare__card compare__card--before">
+            <p class="compare__label">ก่อนใช้ Second Brain</p>
+            <ul>
+              <li>เปิดหลายแอป</li>
+              <li>งานกระจัดกระจาย</li>
+              <li>ไอเดียหาย</li>
+              <li>ไม่รู้ว่าต้องทำอะไรก่อน</li>
+              <li>โปรเจกต์เยอะจนตามไม่ทัน</li>
+            </ul>
+          </div>
+
+          <div class="compare__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </div>
+
+          <div class="compare__card compare__card--after">
+            <p class="compare__label">หลังใช้ <span class="red">Second Brain</span></p>
+            <ul>
+              <li>เปิด Notion แล้วเห็นทุกอย่าง</li>
+              <li>งานอยู่ในระบบเดียว</li>
+              <li>ไอเดียถูกเก็บไว้</li>
+              <li>รู้ว่าอะไรสำคัญที่สุด</li>
+              <li>เห็นภาพรวมของทุกโปรเจกต์</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT'S INCLUDED -->
+    <section class="section section--tint" id="included">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">ทันทีที่สั่งซื้อ</p>
+          <h2>คุณจะได้รับ<span class="red">ทั้งหมดนี้</span></h2>
+        </div>
+
+        <!-- ของหลัก -->
+        <article class="inc-main">
+          <div class="inc-main__text">
+            <p class="inc-main__tag">ระบบหลัก</p>
+            <h3>Second Brain OS</h3>
+            <p>ระบบจัดการงาน โปรเจกต์ โน้ต และเป้าหมายตามหลัก PARA ที่สร้างเสร็จแล้ว เปิดมาใช้ได้ทันที</p>
+            <p class="inc-value">มูลค่า <s>1,290.-</s></p>
+          </div>
+          <div class="inc-main__shot" aria-hidden="true"><img src="assets/pages/dashboard-top.png" alt="" loading="lazy"></div>
+        </article>
+
+        <!-- โบนัส -->
+        <p class="inc-plus">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10.5 3 7.5 3a2.5 2.5 0 0 0 0 5M12 8s1.5-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>
+          แถมฟรีอีก <b>4 Template</b>
+          <span class="hand-note hand-note--bonus" data-draw aria-hidden="true">
+            <span class="hand-note__text">ไม่ต้องจ่ายเพิ่มสักบาท</span>
+            <svg class="hand-note__arrow" viewBox="0 0 80 84"><path class="hn-line" d="M56 6 C 70 40, 50 68, 14 72"/><path class="hn-head" d="M27 61 L13 72 L28 81"/></svg>
+          </span>
+        </p>
+        <div class="inc-bonus">
+          <article class="bonus">
+            <span class="bonus__no">BONUS 01</span>
+            <span class="bonus__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h4"/></svg></span>
+            <h3>Daily Journal</h3>
+            <p>บันทึกและทบทวนแต่ละวัน ใช้เวลาไม่กี่นาที</p>
+            <p class="bonus__price"><span class="free">ฟรี</span></p>
+          </article>
+          <article class="bonus">
+            <span class="bonus__no">BONUS 02</span>
+            <span class="bonus__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="m9 15 2 2 4-4"/></svg></span>
+            <h3>Habit Tracker</h3>
+            <p>ติดตามนิสัยที่อยากสร้าง ให้ทำได้ต่อเนื่อง</p>
+            <p class="bonus__price"><span class="free">ฟรี</span></p>
+          </article>
+          <article class="bonus">
+            <span class="bonus__no">BONUS 03</span>
+            <span class="bonus__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C5.5 4 9 4 12 6c3-2 6.5-2 9-.5V19c-2.5-1.5-6-1.5-9 .5-3-2-6.5-2-9-.5z"/><path d="M12 6v13.5"/></svg></span>
+            <h3>Reading Tracker</h3>
+            <p>จดหนังสือที่อ่าน และสิ่งที่ได้เรียนรู้</p>
+            <p class="bonus__price"><span class="free">ฟรี</span></p>
+          </article>
+          <article class="bonus">
+            <span class="bonus__no">BONUS 04</span>
+            <span class="bonus__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/><circle cx="16" cy="14.5" r="1.4"/></svg></span>
+            <h3>Finance Tracker</h3>
+            <p>บันทึกรายรับรายจ่าย อยู่ในระบบเดียวกัน</p>
+            <p class="bonus__price"><span class="free">ฟรี</span></p>
+          </article>
+        </div>
+
+        <!-- ของที่มาด้วย -->
+        <ul class="inc-extras">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>คู่มือเริ่มต้น</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>วิดีโอสอนใช้งาน</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Template ภาษาไทย + English</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>อัปเดตฟรีในอนาคต</li>
+        </ul>
+
+        <!-- สรุปมูลค่า -->
+        <a class="inc-total" href="#buy">
+          <span class="inc-total__all">มูลค่ารวมทั้งหมด 3,420.-</span>
+          <span class="inc-total__now">วันนี้จ่ายเพียง <b><span data-p="price">790</span>.-</b></span>
+          <span class="inc-total__go">ดูราคาและโค้ดส่วนลด <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- BUY / PRICING -->
+    <section class="section" id="buy">
+      <div class="wrap">
+        <div class="offer">
+          <h2 class="offer__title">Second Brain <span class="red">OS</span></h2>
+
+          <div class="offer__device" aria-hidden="true">
+            <div class="offer__screen"><img src="assets/pages/dashboard-full.webp" alt="หน้าหลัก Second Brain OS" loading="lazy"></div>
+          </div>
+
+          <p class="offer__label">สิ่งที่คุณจะได้รับ</p>
+          <ul class="offer__list">
+            <li>
+              <div><b>Second Brain OS</b> <span class="tag">ระบบหลัก</span><small>ระบบหลักสำหรับจัดการทุกอย่างในชีวิตและการทำงานไว้ในที่เดียว</small></div>
+              <s>1,290</s>
+            </li>
+            <li>
+              <div><b>Bonus 4 Template Productivity</b><small>Template ที่ช่วยเติมเต็มระบบให้สมบูรณ์มากขึ้น</small></div>
+              <s>1,260</s>
+            </li>
+            <li>
+              <div><b>คู่มือเริ่มต้น + วิดีโอสอนใช้งาน</b><small>สำหรับคนที่ไม่เคยใช้ Notion มาก่อน</small></div>
+              <s>680</s>
+            </li>
+            <li>
+              <div><b>Template ภาษาไทย + English</b><small>ได้รับ Template ทั้งเวอร์ชันภาษาไทยและภาษาอังกฤษ</small></div>
+              <s>190</s>
+            </li>
+          </ul>
+
+          <!-- คูปองส่วนลด -->
+          <div class="coupon">
+            <div class="coupon__body">
+              <p class="coupon__eyebrow">โปรปีใหม่</p>
+              <p class="coupon__code" data-p="code">NEWYEAR27</p>
+              <p class="coupon__note">ใช้โค้ด "<span data-p="code">NEWYEAR27</span>" เพื่อรับ<span class="nowrap">ราคาเปิดตัว ลด <span data-p="save">800</span>.-</span><br>กดซื้อผ่านปุ่มด้านล่าง ระบบใส่โค้ดให้อัตโนมัติ</p>
+            </div>
+            <button class="coupon__copy" type="button" data-copy="NEWYEAR27" data-p-copy>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <span>คัดลอกโค้ด</span>
+            </button>
+          </div>
+
+          <div class="offer__price">
+            <p class="offer__regular">ราคาปกติ 1,590 บาท <span class="offer__save">ราคาเปิดตัว ลด <span data-p="save">800</span>.-</span></p>
+            <p class="offer__now">วันนี้เหลือเพียง <strong data-p="price">790</strong> บาท</p>
+          </div>
+
+          <a class="btn btn--block offer__btn" data-buy href="https://buy.stripe.com/dRm8wRctxd4Q1PR1mFbEA07?prefilled_promo_code=NEWYEAR27"><span>เริ่มใช้ Second Brain OS <span class="nowrap">· <span data-p="price">790</span> บาท</span></span></a>
+          <p class="offer__trust">จ่ายครั้งเดียว · ใช้ได้ตลอด · <span class="nowrap">ไม่พอใจ คืนเงินเต็มจำนวนภายใน 7 วัน</span><br><span class="nowrap">ชำระผ่าน Stripe รองรับบัตรและ PromptPay</span></p>
+
+          <div class="offer__mail">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+            <p><b>ซื้อแล้ว อย่าลืมเช็กอีเมลนะครับ</b> ถ้าไม่เจอในกล่องจดหมาย ลองดูในโฟลเดอร์สแปมหรือจดหมายขยะ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tint" id="faq">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>คำถามที่<span class="red">พบบ่อย</span></h2>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Second Brain OS คืออะไร?</summary>
+            <div class="faq__a"><p>Second Brain OS คือเทมเพลต Notion สำเร็จรูปที่รวมงาน โปรเจกต์ โน้ต ไอเดีย และเป้าหมายไว้ในระบบเดียว จัดเรียงตามหลัก PARA ให้คุณรู้ว่าวันนี้ต้องทำอะไร และทุกอย่างอยู่ตรงไหน กด Duplicate แล้วเริ่มใช้ได้ทันที ไม่ต้องสร้างระบบเอง</p></div>
+          </details>
+          <details>
+            <summary>ไม่เคยใช้ Notion มาก่อน ใช้ได้ไหม?</summary>
+            <div class="faq__a"><p>ได้ครับ มีคู่มือเริ่มต้นและวิดีโอสอนการใช้งานทีละขั้นตอน ใช้กับ Notion แพ็กเกจฟรีได้ ไม่ต้องจ่ายเพิ่ม และใช้ได้ทั้งคอม มือถือ และแท็บเล็ต ข้อมูลซิงก์กันทุกเครื่อง</p></div>
+          </details>
+          <details>
+            <summary>ราคาเปิดตัวคืออะไร หลังจบโปรราคาเท่าไหร่?</summary>
+            <div class="faq__a"><p>ตอนนี้ Second Brain OS เพิ่งเปิดขาย จึงมีราคาเปิดตัว <span data-p="price">790</span> บาท เมื่อใช้โค้ด <span data-p="code">NEWYEAR27</span> หลังจบช่วงเปิดตัว ราคาจะเป็น 1,590 บาท จ่ายครั้งเดียว ใช้ได้ตลอด ไม่มีค่ารายเดือน</p></div>
+          </details>
+          <details>
+            <summary>หลังซื้อจะได้รับเทมเพลตยังไง?</summary>
+            <div class="faq__a"><p>หลังชำระเงิน คุณจะเห็นลิงก์เทมเพลตทันทีที่หน้าขอบคุณ และได้รับลิงก์ทางอีเมลด้วย เปิดลิงก์แล้วกด Duplicate เพื่อคัดลอกเข้า Notion ของคุณ ถ้าไม่เจออีเมล ลองดูในโฟลเดอร์สแปม หรือทัก IG <a class="faq__link" href="https://www.instagram.com/_ccrimsonn/" target="_blank" rel="noopener">_ccrimsonn</a></p></div>
+          </details>
+          <details>
+            <summary>ซื้อแล้วไม่ถูกใจ ขอคืนเงินได้ไหม?</summary>
+            <div class="faq__a"><p>ได้ครับ ถ้าใช้แล้วไม่ตอบโจทย์ แจ้งภายใน 7 วันหลังซื้อทาง IG <a class="faq__link" href="https://www.instagram.com/_ccrimsonn/" target="_blank" rel="noopener">_ccrimsonn</a> พร้อมอีเมลที่ใช้สั่งซื้อ จะคืนเงินเต็มจำนวนให้ผ่านช่องทางเดิมที่ชำระ</p></div>
+          </details>
+          <details>
+            <summary>ถ้ามีข้อสงสัยเพิ่มเติม?</summary>
+            <div class="faq__a"><p>ติดต่อ IG: <a class="faq__link" href="https://www.instagram.com/_ccrimsonn/" target="_blank" rel="noopener">_ccrimsonn</a></p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="easy final" aria-label="ซื้อเทมเพลต">
+      <div class="wrap easy__inner">
+        <h2>พร้อมเริ่ม<span class="nowrap">จัดระเบียบชีวิต</span><br><span class="red nowrap">แล้วใช่ไหม</span></h2>
+        <p class="section__lead">โปรปีใหม่ ใช้โค้ด <b class="final__code"><span data-p="code">NEWYEAR27</span></b> รับราคาเปิดตัว <span data-p="price">790</span> บาท (ราคาปกติ 1,590)</p>
+        <a class="btn final__btn" data-buy href="https://buy.stripe.com/dRm8wRctxd4Q1PR1mFbEA07?prefilled_promo_code=NEWYEAR27"><span>เริ่มใช้ Second Brain OS <span class="nowrap">· <span data-p="price">790</span> บาท</span></span></a>
+        <p class="final__note">จ่ายครั้งเดียว ใช้ได้ตลอด · ระบบใส่โค้ดให้อัตโนมัติ</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ปุ่มซื้อลอย (มือถือ) -->
+  <a class="float-cta" data-buy href="https://buy.stripe.com/dRm8wRctxd4Q1PR1mFbEA07?prefilled_promo_code=NEWYEAR27" aria-hidden="true" tabindex="-1">
+    <span class="float-cta__text">
+      <span class="float-cta__price"><b><span data-p="price">790</span>.-</b></span>
+      <span class="float-cta__code">โค้ด <span data-p="code">NEWYEAR27</span></span>
+    </span>
+    <span class="float-cta__btn">ซื้อเลย
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </span>
+  </a>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a href="#top" class="brand brand--sm">
+        <img class="brand__logo" src="assets/logo-avatar.png" alt="" width="28" height="28">
+        <span>Second Brain <span class="red">OS</span></span>
+      </a>
+      <p>© 2026 Second Brain OS · เทมเพลต Notion</p>
+    </div>
+  </footer>
+
+  <script>
+    // ปุ่มเล่นวิดีโอตรงกลาง: ซ่อนเมื่อเริ่มเล่น
+    const v = document.getElementById('intro');
+    const playBtn = document.querySelector('.video__play');
+    const box = document.querySelector('.video');
+    playBtn.addEventListener('click', () => v.play());
+    v.addEventListener('play', () => box.classList.add('is-playing'));
+    v.addEventListener('pause', () => { if (!v.seeking) box.classList.remove('is-playing'); });
+
+    // ปุ่มคัดลอกโค้ดส่วนลด
+    document.querySelectorAll('[data-copy]').forEach(btn => {
+      const label = btn.querySelector('span');
+      const original = label.textContent;
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copy);
+          label.textContent = 'คัดลอกแล้ว';
+        } catch {
+          label.textContent = 'โค้ด: ' + btn.dataset.copy;
+        }
+        btn.classList.add('is-copied');
+        setTimeout(() => { label.textContent = original; btn.classList.remove('is-copied'); }, 2000);
+      });
+    });
+
+    // กดดูรูปเทมเพลตแบบขยาย
+    const lb = document.getElementById('lightbox');
+    const lbScroll = lb.querySelector('.lightbox__scroll');
+    const lbImg = lbScroll.querySelector('img');
+    const preview = { src: lbImg.getAttribute('src'), alt: lbImg.alt, w: 1000 };
+    const openLightbox = ({ src, alt, w }) => {
+      lbImg.src = src;
+      lbImg.alt = alt;
+      lbImg.style.width = `min(100%, ${w}px)`;
+      lb.showModal();
+      lbScroll.scrollTop = 0;
+      document.body.style.overflow = 'hidden';
+    };
+    document.querySelectorAll('[data-lightbox-open]').forEach(el =>
+      el.addEventListener('click', () => openLightbox(preview))
+    );
+
+    // รูปในการ์ดฟีเจอร์และการ์ดหน้าต่างๆ ก็กดขยายได้
+    document.querySelectorAll('.tablet__screen img, .bento__media img').forEach(img => {
+      img.classList.add('is-zoomable');
+      img.tabIndex = 0;
+      img.setAttribute('role', 'button');
+      const open = () => openLightbox({
+        // รูปเต็มอยู่โฟลเดอร์เดียวกับรูปในการ์ด
+        src: img.dataset.full ? new URL(img.dataset.full.split('/').pop(), img.currentSrc || img.src).href : (img.currentSrc || img.src),
+        alt: img.alt,
+        // รูปเต็มหน้ากว้างได้ 1000px รูปเล็กขยายไม่เกิน 2 เท่าเพื่อไม่ให้แตก
+        w: img.dataset.full ? 1000 : Math.min((img.naturalWidth || 500) * 2, 1000),
+      });
+      img.addEventListener('click', open);
+      img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+    lb.querySelector('.lightbox__close').addEventListener('click', () => lb.close());
+    lb.addEventListener('click', e => { if (e.target === lb || e.target === lbScroll) lb.close(); });
+    lb.addEventListener('close', () => { document.body.style.overflow = ''; });
+
+    // โปรปีใหม่: ราคาเปลี่ยนตามวันที่ (เวลาไทย) แก้ราคา/โค้ด/วันหมดเขตได้ที่นี่ที่เดียว
+    const STRIPE = 'https://buy.stripe.com/dRm8wRctxd4Q1PR1mFbEA07';
+    const PROMO = [
+      { end: '2027-01-01T00:00:00+07:00', price: '790', save: '800', code: 'NEWYEAR27', until: '31 ธ.ค.' },
+      // ต้องสร้างโค้ด JAN990 (ลด 600 บาท: 1,590 → 990) ใน Stripe ก่อน 1 ม.ค.
+      { end: '2027-02-01T00:00:00+07:00', price: '990', save: '600', code: 'JAN990', until: '31 ม.ค.' },
+    ];
+    (() => {
+      // ดูตัวอย่างวันอื่นได้ด้วย ?promo-date=2027-01-15
+      const q = new URLSearchParams(location.search).get('promo-date');
+      const offset = q ? new Date(q + 'T12:00:00+07:00') - Date.now() : 0;
+      const now = () => Date.now() + offset;
+      const idx = PROMO.findIndex(p => now() < new Date(p.end));
+      if (idx < 0) { document.documentElement.classList.add('promo-ended'); return; }
+      const p = PROMO[idx];
+      const set = (key, val) => document.querySelectorAll(`[data-p="${key}"]`).forEach(el => { el.textContent = val; });
+      set('price', p.price); set('save', p.save); set('code', p.code); set('until', p.until);
+      document.querySelectorAll('[data-p-copy]').forEach(el => { el.dataset.copy = p.code; });
+      document.querySelectorAll('a[data-buy]').forEach(a => { a.href = `${STRIPE}?prefilled_promo_code=${p.code}`; });
+      document.querySelectorAll('.ladder__step').forEach(li => {
+        const i = +li.dataset.step;
+        li.classList.toggle('is-past', i < idx);
+        li.classList.toggle('is-now', i === idx);
+      });
+
+      const cd = document.querySelector('[data-countdown]');
+      const end = new Date(p.end).getTime();
+      const pad = n => String(n).padStart(2, '0');
+      const tick = () => {
+        const ms = Math.max(0, end - now());
+        const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
+        if (cd) {
+          cd.hidden = false;
+          cd.querySelector('[data-cd="d"]').textContent = d;
+          cd.querySelector('[data-cd="h"]').textContent = pad(h);
+          cd.querySelector('[data-cd="m"]').textContent = pad(m);
+          cd.querySelector('[data-cd="s"]').textContent = pad(s);
+        }
+        set('left', d >= 1 ? `เหลืออีก ${d} วัน` : 'วันสุดท้าย!');
+        if (ms === 0) location.reload();
+      };
+      tick(); setInterval(tick, 1000);
+    })();
+
+    // เมนูมือถือ: กดปุ่มสามขีดเพื่อเปิด/ปิด ปิดเองเมื่อกดลิงก์ กดนอกเมนู หรือกด Esc
+    const navEl = document.querySelector('.nav');
+    const navToggle = document.querySelector('.nav__toggle');
+    if (navEl && navToggle) {
+      const setMenu = open => {
+        navEl.classList.toggle('is-open', open);
+        navToggle.setAttribute('aria-expanded', open);
+        navToggle.setAttribute('aria-label', open ? 'ปิดเมนู' : 'เปิดเมนู');
+      };
+      navToggle.addEventListener('click', () => setMenu(!navEl.classList.contains('is-open')));
+      navEl.querySelectorAll('.nav__links a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+      document.addEventListener('click', e => { if (!navEl.contains(e.target)) setMenu(false); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+    }
+
+    // ปุ่มซื้อลอยบนมือถือ: โผล่หลังเลื่อนพ้นปุ่มใน hero และหลบตอนถึงส่วนราคา/ปุ่มท้ายหน้า
+    const floatCta = document.querySelector('.float-cta');
+    if (floatCta && 'IntersectionObserver' in window) {
+      const heroCta = document.querySelector('.hero__cta');
+      const hideZones = [document.querySelector('#buy .offer'), document.querySelector('.final'), document.querySelector('.footer')].filter(Boolean);
+      const seen = new Map();
+      let pastHero = false;
+      const update = () => {
+        const inHide = [...seen.values()].some(Boolean);
+        floatCta.classList.toggle('is-show', pastHero && !inHide);
+      };
+      new IntersectionObserver(([en]) => {
+        pastHero = !en.isIntersecting && en.boundingClientRect.top < 0;
+        update();
+      }).observe(heroCta);
+      const zoneIo = new IntersectionObserver(entries => {
+        entries.forEach(en => seen.set(en.target, en.isIntersecting));
+        update();
+      });
+      hideZones.forEach(z => zoneIo.observe(z));
+    }
+
+    // ลูกศร "วิดีโอแนะนำ": วาดเส้นเมื่อเลื่อนมาเห็น
+    // (ใช้กับโน้ตลายมือทุกจุดที่มี data-draw)
+    if ('IntersectionObserver' in window) {
+      const drawIo = new IntersectionObserver(entries => {
+        entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-draw'); drawIo.unobserve(en.target); } });
+      }, { threshold: 0.6 });
+      document.querySelectorAll('[data-draw]').forEach(el => drawIo.observe(el));
+    } else {
+      document.querySelectorAll('[data-draw]').forEach(el => el.classList.add('is-draw'));
+    }
+    // ลูกเล่นตอนเลื่อน: เนื้อหาค่อยๆ โผล่ + เมนูบนหลบตอนเลื่อนลง
+    (() => {
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (!calm && 'IntersectionObserver' in window) {
+        const sel = '.rule-title, .tour__stage, .preview__text, .preview__grid > .window, .pitch__inner, .section__head, .section__lead, .bento__card, .who, .page-card, .easy__inner > *, .step, .story__side, .story__body, .compare__card, .compare__arrow, .inc-main, .inc-plus, .bonus, .inc-extras, .inc-total, .offer, .faq details';
+        const els = [...document.querySelectorAll(sel)].filter(el => !el.closest('.hero, .lightbox, dialog') && !el.parentElement.closest('.rv') && (el.classList.add('rv'), true));
+        // การ์ดที่อยู่แถวเดียวกันโผล่ไล่กันทีละใบ
+        els.forEach(el => {
+          const sibs = [...el.parentElement.children].filter(s => s.classList.contains('rv'));
+          const i = sibs.indexOf(el);
+          if (sibs.length > 1) el.style.setProperty('--rv-d', Math.min(i, 5) * 90 + 'ms');
+        });
+        document.documentElement.classList.add('rv-on');
+        const rvIo = new IntersectionObserver(entries => {
+          entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-in'); rvIo.unobserve(en.target); } });
+        }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+        els.forEach(el => rvIo.observe(el));
+      }
+
+      const nav = document.querySelector('.nav');
+      const toggle = document.querySelector('.nav__toggle');
+      let lastY = window.scrollY, ticking = false;
+      const onScroll = () => {
+        const y = window.scrollY, dy = y - lastY;
+        const menuOpen = toggle && toggle.getAttribute('aria-expanded') === 'true';
+        if (y < 160 || menuOpen) nav.classList.remove('nav--hide');
+        else if (dy > 6) nav.classList.add('nav--hide');
+        else if (dy < -6) nav.classList.remove('nav--hide');
+        if (Math.abs(dy) > 6) lastY = y;
+        ticking = false;
+      };
+      window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+      nav.addEventListener('focusin', () => nav.classList.remove('nav--hide'));
+    })();
+  </script>
+</body>
+</html>
