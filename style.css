@@ -1620,3 +1620,18 @@ a[data-buy] > span { text-align: center; }
 .compare__card ul { margin-bottom: 24px; }
 .compare__feel { margin-top: auto; }
 .pain__prob p { color: var(--ink-2); }
+
+
+/* โน้ต "ไม่ต้องจ่ายเพิ่มสักบาท" บนจอใหญ่: อยู่ขวาของแถวของที่มาด้วย ลูกศรชี้ขึ้นไปที่การ์ดโบนัส */
+.extras-note { position: relative; height: 0; }
+.hand-note--extras { display: none; }
+@media (min-width: 641px) {
+  .inc-plus .hand-note--bonus { display: none; }
+  .hand-note--extras {
+    display: flex; right: 4px; top: -66px;
+    flex-direction: column; align-items: flex-end;
+  }
+  .hand-note--extras .hand-note__arrow { width: 64px; scale: 1 -1; margin-right: 36px; }
+  .hand-note--extras .hand-note__text { margin-top: 8px; }
+  .extras-note + .inc-total { margin-top: 64px; }
+}
