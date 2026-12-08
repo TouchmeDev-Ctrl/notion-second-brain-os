@@ -1593,3 +1593,30 @@ a[data-buy] > span { text-align: center; }
   content: ""; flex: none; width: 18px; height: 18px; margin-top: 4px; border-radius: 50%;
   background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 11px no-repeat;
 }
+
+/* ===== Before/After: เล่าเป็นช่วงของวัน ===== */
+.compare__card ul { gap: 18px; }
+.compare__time {
+  display: block; margin-bottom: 2px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .02em;
+}
+.compare__card--before .compare__time { color: var(--ink-3); }
+.compare__card--before li { color: var(--ink-2); }
+.compare__card--after .compare__time { color: var(--red); }
+.compare__card--after li { font-weight: 400; }
+.compare__card li::before { top: 22px; }
+.compare__feel {
+  margin-top: 24px; padding: 14px 16px; border-radius: 14px;
+  font-size: .95rem; line-height: 1.5;
+}
+.compare__feel b { display: block; font-size: .78rem; font-weight: 600; margin-bottom: 2px; }
+.compare__card--before .compare__feel { background: #E2E2E5; color: var(--ink-2); }
+.compare__card--before .compare__feel b { color: var(--ink-3); }
+.compare__card--after .compare__feel { background: var(--red-soft); color: var(--ink); font-weight: 600; }
+.compare__card--after .compare__feel b { color: var(--red); }
+.compare { align-items: stretch; }
+.compare__arrow { align-self: center; }
+.compare__card { display: flex; flex-direction: column; }
+.compare__card ul { margin-bottom: 24px; }
+.compare__feel { margin-top: auto; }
+.pain__prob p { color: var(--ink-2); }
