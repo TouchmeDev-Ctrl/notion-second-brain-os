@@ -1628,10 +1628,22 @@ a[data-buy] > span { text-align: center; }
 @media (min-width: 641px) {
   .inc-plus .hand-note--bonus { display: none; }
   .hand-note--extras {
-    display: flex; right: 4px; top: -66px;
+    display: flex; right: 4px; top: 8px;
     flex-direction: column; align-items: flex-end;
   }
   .hand-note--extras .hand-note__arrow { width: 64px; scale: 1 -1; margin-right: 36px; }
   .hand-note--extras .hand-note__text { margin-top: 8px; }
-  .extras-note + .inc-total { margin-top: 64px; }
+  .inc-extras + .inc-total { margin-top: 64px; }
+}
+
+/* มือถือ: โน้ตอยู่ใต้การ์ดโบนัส ชิดขวา ลูกศรชี้ขึ้นไปที่ BONUS 04 */
+@media (max-width: 640px) {
+  .inc-plus .hand-note--bonus { display: none; }
+  .extras-note { height: auto; display: flex; justify-content: flex-end; margin-top: 10px; }
+  .hand-note--extras {
+    display: flex; position: static; flex-direction: row; align-items: flex-end; gap: 2px;
+  }
+  .hand-note--extras .hand-note__text { order: 1; font-size: 1rem; margin: 0 0 2px; }
+  .hand-note--extras .hand-note__arrow { order: 2; width: 40px; scale: 1 -1; margin: 0 18px 0 0; }
+  .extras-note + .inc-extras { margin-top: 14px; }
 }
